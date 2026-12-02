@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sake.App", "src\Sake.App\Sake.App.csproj", "{A2E0D116-463B-4ECF-9C96-8E7F0E1A36D1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sake.Tests", "tests\Sake.Tests\Sake.Tests.csproj", "{F13D5B6B-BF3D-4D3A-A506-1F4EE7BF70CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A2E0D116-463B-4ECF-9C96-8E7F0E1A36D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2E0D116-463B-4ECF-9C96-8E7F0E1A36D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2E0D116-463B-4ECF-9C96-8E7F0E1A36D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2E0D116-463B-4ECF-9C96-8E7F0E1A36D1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F13D5B6B-BF3D-4D3A-A506-1F4EE7BF70CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F13D5B6B-BF3D-4D3A-A506-1F4EE7BF70CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F13D5B6B-BF3D-4D3A-A506-1F4EE7BF70CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F13D5B6B-BF3D-4D3A-A506-1F4EE7BF70CC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
